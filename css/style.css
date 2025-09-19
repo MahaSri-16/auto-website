@@ -1,0 +1,488 @@
+*{
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+ul{
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+ul li{
+    
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+/**********************top start***************/
+
+.top{
+    background-color: #f4f4f4;
+    margin: 0px 0px 0px 0px;
+    padding: 10px 0px 10px 0px;
+}
+
+.top .box{
+    padding: 0px 00px 0px 0px;
+
+}
+.icon{
+    margin: 0px 0px 0px 0px;
+}
+.icon i{
+    margin: 0px 20px 20px 0px;
+    padding: 0px 0px 0px 0px;
+    color: #1e6d32;
+    float: left;
+
+}
+h5{
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    font-family: cursive;
+    
+}
+    
+.num{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: large;
+}
+h6{
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    font-family: cursive;
+}
+/**********************top end***************/
+
+/**********************menu start***************/
+.menu{
+    margin: 0px 0px 0px 0px;
+    padding: 0px 75px 0px 30px;
+    background-color: #1e6d32;
+    font-family: cursive;
+    color: aliceblue;
+
+}
+.navbar-expand-lg .navbar-nav .nav-item{
+    padding: 0px 0px 0px 0px;
+    margin: 0px 60px 0px 0px;
+}
+.navbar-expand-lg .navbar-nav .nav-item .nav-link{
+    color: #ffffff;
+}
+/**********************menu end***************/
+/**********************banner start***************/
+.banner{
+    background: url(../image/road.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    padding: 60px 0px 60px 0px;
+    margin: 0px 0px 0px 0px;
+    background-position: inherit;
+    position: relative;
+    text-align: center;
+}
+.banner button:hover{
+    color:black;
+    background-color:  chartreuse;
+    transition: 0.7s;
+    
+}
+.banner button{
+    color: black;
+    background-color:lightgreen;
+    padding: 15px;
+    margin: 30px 0px 0px 0px;
+}
+.text{
+    color: #ffffff;
+    padding: 90px 0px 90px 0px;
+    margin: 20px 20px 20px 20px;
+    font-family: cursive;
+    font-size: larger;
+
+}
+.text h5{
+    margin: 20px 0px 0px 0px;
+}
+.banner::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #00000082;
+}
+.banner *{
+    position: relative;
+    z-index: 1;
+}
+
+/**********************banner end***************/
+/**********************Auto start***************/
+.auto{
+    padding: 0px 0px 0px 0px;
+    margin: 80px 0px 0px 0px;
+}
+h4{
+    padding: 10px 10px 20px 10px;
+    margin: 0px 0px 40px 0px;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: cursive;
+    font-size: 25px;
+}
+.auto h3{
+    padding: 10px 10px 10px 10px;
+    margin: 0px 0px 60px 0px;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: cursive;
+    font-size: 30px;
+}
+.auto .box{
+    
+    padding: 0px 0px 0px 0px;
+    margin: 60px 0px 0px 0px;
+    text-align: center;
+
+
+
+}
+.auto .box i{
+    padding: 35px 35px 35px 40px;
+    margin: 10px 10px 10px 10px;
+    background-color: #1e6d32;
+    border-radius: 20px;
+    border: 20px solid yellow;
+    font-size: 36px;
+    color: white;
+
+}
+.auto h2{
+    padding: 60px 0px 0px 40px;
+    margin: 0px 40px 0px 0px;
+    text-align: center;
+    color: black;
+    text-transform: capitalize;
+    font-family: cursive;
+    font-size: 28px;
+    
+}
+p{
+    
+    padding: 0px 0px 0px 0px;
+    margin: 0px 0px 0px 0px;
+    text-align: center;
+    color: black;
+    text-transform: capitalize;
+    font-family: cursive;
+    font-size: 18px;
+}
+.auto button{
+    
+    color: black;
+    background-color:lightgreen;
+    padding: 15px;
+    margin: 30px 0px 0px 0px;
+}
+.auto .auto_btn{
+    text-align: center;
+    margin: 30px 0px 0px 0px;
+
+}
+
+.auto button:hover{
+    color:black;
+    background-color:  chartreuse;
+    
+}
+.auto button{
+    
+    color: black;
+    background-color:lightgreen;
+    padding: 15px;
+    margin: 30px 0px 0px 0px;
+}
+
+
+/**********************AUTO end***************/
+
+
+.photo{
+    padding: 0px 0px 0px 0px;
+    margin: 60px 0px 0px 0px;
+    background-color: #f4f4f4;
+}
+
+.photo h3{
+    padding: 60px 0px 0px 40px;
+    margin: 0px 40px 0px 0px;
+    text-align: center;
+    color: black;
+    text-transform: capitalize;
+    font-family: cursive;
+    font-size: 28px;    
+}
+.photo p{
+    text-align: justify;
+    padding: 0px 0px 0px 0px;
+    margin: 10px 0px 60px 0px;
+    color: black;
+    text-transform: capitalize;
+    font-family: cursive;
+    font-size: 18px;    
+
+
+}
+.photo button{
+    background-color: #1e6d32;
+    color: white;
+    font-family: cursive;
+    font-size: 18px; 
+    border: 10px soild ;
+    border-radius: 10px;
+    padding: 10px 10px 10px 10px;
+
+}
+
+.photo .photo_btn{
+    text-align: center;
+    margin: 80px 0px 0px 0px;
+
+}
+
+.photo button:hover{
+    color:black;
+    background-color:  chartreuse;
+    
+}
+.photo button{
+    
+    color: black;
+    background-color:lightgreen;
+    padding: 15px;
+    margin: 30px 0px 0px 0px;
+}
+/**********************photo end***************/
+/**********************margin start***************/
+.margin{
+    text-align: center;
+    margin: 30px 0px 10px 0px;
+    padding: 20px 0px 0px 0px;
+    background-color: #ffffff;
+}
+.margin h3{
+    padding: 10px 0px 10px 0px;
+    margin: 0px 0px 10px 0px;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: cursive;
+    font-size: 30px;
+}
+.margin h4{
+    padding: 10px 0px 30px 0px;
+    margin: 0px 0px 10px 0px;
+    text-align: center;
+    font-family: cursive;
+    text-transform: capitalize;
+    font-size: 30px;
+}
+.margin p{
+    text-align: center;
+    text-align: justify;
+    padding: 0px 0px 0px 0px;
+    margin: 10px 0px 19px 57px;
+    color: black;
+    font-family: cursive;
+    font-size: 18px;  
+}
+.margin h5{
+    padding: 0px 0px 0px 40px;
+    margin: 0px 0px 0px 20xpx;
+    text-align: left;
+    font-family: cursive;
+    text-transform: capitalize;
+    font-size: 30px;
+}
+.margin i{
+    float: left;
+    font-size: 50px;
+    padding: 0px 0px 0px 0px;
+    margin: 5px 0px 0px 0px;
+}
+.margin :hover h5{
+    color: green;
+
+}
+.margin :hover i{
+    color: green;
+}
+.margin .icon{
+    text-align: start;
+    margin: 0px 0px 40px 52px;
+    padding: 0px 0px 0px 0px;
+}
+.margin .icon i{
+    float: unset;
+    font-size: 10px;
+    color: black;
+    margin: 0px 0px 0px 5px;
+}
+.margin .icon a{
+    text-decoration: none;
+    color: black;
+}
+.margin button{
+    background-color:greenyellow ;
+    color: white;
+    font-size: 18px; 
+    border: 10px soild ;
+    border-radius: 10px;
+    padding: 15px 40px 15px 40px;
+
+}
+
+.margin .margin_btn{
+    text-align: center;
+    margin: 80px 0px 0px 0px;
+
+}
+/**********************margin end***************/
+/* back start */
+.back{
+    background-color: #f4f4f4;
+}
+.back h2{
+    font-size: 30px;
+    text-align: center;
+    font-family: cursive;
+}
+.back h3{
+    font-size: 25px;
+    text-align: center;
+    margin: 15px 0px 31px 0px;
+    font-family: cursive;
+}
+.back .box .start{
+    text-align: justify;
+    padding: 0px 0px 0px 0px;
+    margin: 0px 0px 0px 14px;
+}
+.back .box .start p{
+    font-size: 15px;
+    margin: 0px 0px 23px 0px;
+    text-align: start;
+}
+.back .box .start a{
+    text-decoration: none;
+    color: #1e6d32;
+}
+.back .box .start i{
+    font-size: 10px;
+    margin: 0px 0px 0px 5px;
+}
+
+.container {
+    position: relative;
+    width: 50%;
+  }
+  
+  .image {
+    opacity: 1;
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: .5s ease;
+    backface-visibility: hidden;
+  }
+  
+  .middle {
+    transition: .5s ease;
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    text-align: center;
+  }
+  .middle i{
+    color: black;
+
+  }
+  
+  
+  
+  .container:hover .middle {
+    opacity: 1;
+  }
+  
+  .text {
+    color: white;
+    font-size: 16px;
+    padding: 16px 32px;
+  }
+/* back end */
+/* end start*/
+
+
+
+
+
+.end{
+    background-color: #323639;
+    margin: 40px 0px 0px 0px ;
+    padding: 0px 0px 0px 0px;
+
+}
+.end li{
+
+    list-style: none;
+    display: inline-block;
+
+}
+.end .form-form{
+    cursor: pointer;
+    padding: 5px 5px 5px 5px;
+    margin: 5px 5px 5px 5px;
+}
+.end .form-form{
+    color: white;
+    margin: 0px 0px 0px 50px;
+    padding: 0px 0px 0px 0px;
+}
+.end h3{
+    font-size: 20px;
+    font-family: cursive;
+    text-align: center;
+    text-transform: uppercase;
+    color: white;
+    
+    padding: 20px 0px 20px 0px;
+    margin: 20px 20px 0px 20px;
+
+}
+.end p{
+    padding: 20px 0px 0px 0px;
+    margin: 0px 40px 20px 40px;
+    font-size: 15px;
+    font-family: cursive;
+    text-align: start;
+    text-transform: capitalize;
+    color: white;
+    text-align: justify;
+
+
+}
+.end li i{
+    font-size: 40px;
+    padding: 0px 20px 0px 0px;
+    color: white;
+}
+
+
+
+
+/* end end*/
+
+
+
